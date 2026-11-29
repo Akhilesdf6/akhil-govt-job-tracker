@@ -7,7 +7,7 @@ on:
       - "requirements.txt"
   workflow_dispatch:
   schedule:
-    - cron: "0 */3 * * *" # Every 3 hours UTC; GitHub may delay scheduled starts.
+    - cron: "0 3,14 * * *" # 08:30 and 19:30 IST (GitHub may delay scheduled starts).
 permissions:
   contents: write
 concurrency:
