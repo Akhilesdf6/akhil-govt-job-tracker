@@ -138,28 +138,26 @@ def main():
     new = [j for j in jobs if j["id"] not in old]
     if new:
         for j in new:
-            # Minimal, professional Telegram alert with a clear reading order.
+            # Clean, professional Telegram alert with minimal decoration.
             authority = html.escape(" ".join(j["authority"].split()))
             title = html.escape(" ".join(j["title"].split())[:140])
             category = html.escape(j["category"])
             notice_url = html.escape(j["url"], quote=True)
             card = [
-                "🔔 <b>GOVERNMENT JOB NOTIFICATION</b>",
+                "GOVERNMENT JOB ALERT",
                 "",
                 f"<b>{title}</b>",
-                f"{authority}",
-                f"<i>{category}</i>",
+                f"{authority} | {category}",
                 "",
-                "━━━━━━━━━━━━━━━━━━━━",
-                f"🔗 <a href=\"{notice_url}\">View Official Notification</a>",
+                f"<a href=\"{notice_url}\">View official notification →</a>",
                 "",
-                "<b>Verify before applying</b>",
-                "Qualification • Age limit • SC reservation/relaxation",
-                "Application fee • Last date",
+                "<b>Check before applying</b>",
+                "Qualification · Age limit · Reservation/relaxation",
+                "Application fee · Last date",
                 "",
-                "📊 <a href=\"https://akhilesdf6.github.io/akhil-govt-job-tracker/\">Open Job Tracker Dashboard</a>",
+                f"<a href=\"https://akhilesdf6.github.io/akhil-govt-job-tracker/\">Job tracker dashboard</a>",
                 "",
-                "<i>Auto-detected notice. Eligibility and application status are not yet verified.</i>"
+                "<i>Auto-detected notice. Eligibility and application status are not verified.</i>"
             ]
             send_telegram("\n".join(card))
     with open("seen_ids.json","w",encoding="utf-8") as f:
