@@ -34,13 +34,22 @@ SOURCES = [
     {"name":"SEBI Vacancies","url":"https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes","base":"https://www.sebi.gov.in","kind":"Statutory Institution"},
     {"name":"NITI Aayog Recruitment","url":"https://www.niti.gov.in/work-niti/vacancy-circular","base":"https://www.niti.gov.in","kind":"Central Government"},
     {"name":"ITPO Careers","url":"https://www.itpo.gov.in/career-at-itpo","base":"https://www.itpo.gov.in","kind":"Central PSU"},
-    {"name":"National Career Service Government Vacancies","url":"https://www.ncs.gov.in/pages/govt-job-vacancies.aspx","base":"https://www.ncs.gov.in","kind":"Central Government"}
+    {"name":"National Career Service Government Vacancies","url":"https://www.ncs.gov.in/pages/govt-job-vacancies.aspx","base":"https://www.ncs.gov.in","kind":"Central Government"},
+    {"name":"Kerala Devaswom Recruitment Board","url":"https://kdrb.kerala.gov.in/","base":"https://kdrb.kerala.gov.in","kind":"Kerala State"},
+    {"name":"Kerala Co-operative Service Examination Board","url":"https://keralacseb.kerala.gov.in/","base":"https://keralacseb.kerala.gov.in","kind":"Kerala State"},
+    {"name":"Kerala University Careers","url":"https://www.keralauniversity.ac.in/career","base":"https://www.keralauniversity.ac.in","kind":"Kerala State University"},
+    {"name":"Kerala Agricultural University","url":"https://kau.in/recruitment","base":"https://kau.in","kind":"Kerala State University"},
+    {"name":"Kerala Public Sector Undertakings","url":"https://industry.kerala.gov.in/index.php/psus","base":"https://industry.kerala.gov.in","kind":"Kerala State PSU"},
+    {"name":"EPFO Recruitment","url":"https://www.epfindia.gov.in/site_en/Recruitments.php","base":"https://www.epfindia.gov.in","kind":"Central"},
+    {"name":"AIIMS Recruitment","url":"https://www.aiimsexams.ac.in/","base":"https://www.aiimsexams.ac.in","kind":"Central"},
+    {"name":"NTA Recruitment Notices","url":"https://nta.ac.in/NoticeBoardArchive","base":"https://nta.ac.in","kind":"Central"},
+    {"name":"C-DAC Careers","url":"https://www.cdac.in/index.aspx?id=job","base":"https://www.cdac.in","kind":"Central Autonomous Institution"}
 ]
 EXCLUDE_HINTS = re.compile(r"\b(shortlisted|short list|response sheet|answer key|admit card|hall ticket|call letter|interview|result|ranked list|exam held|objection redressal|provisional list|final list)\b", re.I)
 ROLE_HINTS = re.compile(
-    r"\b(clerk|ldc|lower division|assistant|attendant|data entry|typist|computer|"
+    r"\b(clerk|ldc|lower division|assistant|attendant|office attendant|last grade|peon|process server|record assistant|village field assistant|data entry|typist|computer|"
     r"operator|mts|multi tasking|chsl|ntpc|level[- ]?1|group[- ]?d|peon|helper|"
-    r"support staff|watchman|security guard|fireman|cleaner|gds|gramin dak|"
+    r"support staff|watchman|security guard|fireman|cleaner|sweeper|office helper|junior assistant|library assistant|receptionist|gds|gramin dak|"
     r"branch postmaster|abpm|postman|mail guard|postal assistant|apprentice|"
     r"tradesman|constable|forest guard|driver|stenographer|selection post|"
     r"technician|lab assistant|staff nurse)\b", re.I
