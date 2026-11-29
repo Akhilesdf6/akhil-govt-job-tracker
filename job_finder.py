@@ -74,11 +74,11 @@ SESSION.headers.update({"User-Agent":"AkhilGovtJobTracker/1.3 (official recruitm
 def classify_sc_notice(text):
     """Classify only explicit SC-focused wording; never infer SC eligibility from general reservation."""
     t = " ".join(text.lower().replace("scheduled caste", "sc").split())
-    if re.search(r"\\b(sc only|only for sc|sc candidates only|special recruitment (?:for )?sc|sc special recruitment)\\b", t):
+    if re.search(r"\b(sc only|only for sc|sc candidates only|special recruitment (?:for )?sc|sc special recruitment)\b", t):
         return "SC_ONLY"
-    if re.search(r"\\b(sc/st|sc & st|sc and st|special recruitment.*sc.*st|backlog.*sc|sc.*backlog)\\b", t):
+    if re.search(r"\b(sc/st|sc & st|sc and st|special recruitment.*sc.*st|backlog.*sc|sc.*backlog)\b", t):
         return "SC_ST_OR_BACKLOG"
-    if re.search(r"\\b(sc reservation|reserved for sc|reservation for sc)\\b", t):
+    if re.search(r"\b(sc reservation|reserved for sc|reservation for sc)\b", t):
         return "SC_RESERVATION_MENTIONED"
     return "CHECK_NOTIFICATION"
 
