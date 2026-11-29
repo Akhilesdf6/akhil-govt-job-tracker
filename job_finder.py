@@ -82,6 +82,25 @@ def classify_sc_notice(text):
         return "SC_RESERVATION_MENTIONED"
     return "CHECK_NOTIFICATION"
 
+def telegram_eligibility_match(job):
+    """
+    Conservative alert gate for this user's current profile:
+    SSLC passed, +2 still in progress, 6-month DTP diploma, SC category,
+    no driving licence. If the scraped notice title does not explicitly
+    establish an SSLC-level SC/reserved opening, do not send a Telegram alert.
+    This intentionally prefers missed alerts over misleading eligibility claims.
+    """
+    title = job.get("title", "").lower()
+    sc_status = job.get("sc_classification")
+    has_sslc_level = bool(re.search(r"\\b(sslc|10th|tenth|matriculation)\\b", title))
+    has_sc_signal = sc_status in {"SC_ONLY", "SC_ST_OR_BACKLOG", "SC_RESERVATION_MENTIONED"}
+    disqualifying = re.search(
+        r"\\b(plus ?two|higher secondary|degree|graduate|post ?graduate|engineering|"
+        r"b\\.?tech|diploma in (?!dtp)|iti|heavy vehicle|driving licence|driver|"
+        r"constable driver|experience required)\\b", title
+    )
+    return has_sslc_level and has_sc_signal and not disqualifying
+
 def get_jobs():
     jobs, errors = [], []
     for source in SOURCES:
@@ -140,7 +159,7 @@ def main():
         "jobs":jobs,
         "source_errors":errors,
         "sources_checked":len(SOURCES),
-        "notice":"Broad official-portal keyword monitoring, not exhaustive. SC-only labels require explicit wording in the discovered page text; notices may contain further details in PDFs. Verify every official notification."
+        "notice":"Dashboard may show broad possible notices. Telegram sends only when the scraped title explicitly indicates SSLC/10th-level eligibility and an SC reservation signal, with obvious higher-qualification/licence roles excluded. This conservative title-based filter can miss suitable notices and cannot verify full PDF conditions; always check the official notice before applying."
     }
     with open("docs/jobs.json","w",encoding="utf-8") as f:
         json.dump(output,f,ensure_ascii=False,indent=2)
@@ -148,7 +167,7 @@ def main():
     try:
         with open("seen_ids.json",encoding="utf-8") as f: old=set(json.load(f))
     except (OSError, ValueError): pass
-    new = [j for j in jobs if j["id"] not in old]
+    new = [j for j in jobs if j["id"] not in old and telegram_eligibility_match(j)]
     if new:
         for j in new:
             # Clean, professional Telegram alert with minimal decoration.
@@ -173,11 +192,11 @@ def main():
                 "",
                 f"<a href=\"https://akhilesdf6.github.io/akhil-govt-job-tracker/\">Job tracker dashboard</a>",
                 "",
-                "<i>Auto-detected notice. Eligibility and application status are not verified.</i>"
+                "<i>Matched SSLC-level + SC title filter. Confirm age, exact qualification, certificate, deadline and full PDF conditions in the official notice before applying.</i>"
             ]
             send_telegram("\n".join(card))
     with open("seen_ids.json","w",encoding="utf-8") as f:
-        json.dump(sorted(old|{j["id"] for j in jobs}),f)
+        json.dump(sorted(old|{j["id"] for j in jobs if telegram_eligibility_match(j)}),f)
     print(f"Checked {len(SOURCES)} official portals; collected {len(jobs)} possible notices; {len(new)} new; {len(errors)} source errors.")
     for e in errors: print("SOURCE ERROR:",e)
 
