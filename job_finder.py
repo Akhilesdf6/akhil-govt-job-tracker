@@ -138,25 +138,28 @@ def main():
     new = [j for j in jobs if j["id"] not in old]
     if new:
         for j in new:
-            # Clean, compact Telegram alert. Keep only useful fields; avoid repetitive unverified placeholders.
+            # Minimal, professional Telegram alert with a clear reading order.
             authority = html.escape(" ".join(j["authority"].split()))
             title = html.escape(" ".join(j["title"].split())[:140])
             category = html.escape(j["category"])
             notice_url = html.escape(j["url"], quote=True)
             card = [
-                "🚨 <b>NEW GOVERNMENT JOB ALERT</b>",
-                "━━━━━━━━━━━━━━━━━━",
-                f"💼 <b>{title}</b>",
+                "🔔 <b>GOVERNMENT JOB NOTIFICATION</b>",
                 "",
-                f"🏛️ <b>Department:</b> {authority}",
-                f"📂 <b>Category:</b> {category}",
+                f"<b>{title}</b>",
+                f"{authority}",
+                f"<i>{category}</i>",
                 "",
-                f"🔗 <a href=\"{notice_url}\"><b>OPEN OFFICIAL NOTIFICATION</b></a>",
+                "━━━━━━━━━━━━━━━━━━━━",
+                f"🔗 <a href=\"{notice_url}\">View Official Notification</a>",
                 "",
-                "⚠️ <b>Before applying:</b> Check qualification, age limit, SC reservation/relaxation, application fee and last date in the official notification.",
+                "<b>Verify before applying</b>",
+                "Qualification • Age limit • SC reservation/relaxation",
+                "Application fee • Last date",
                 "",
-                "📊 <a href=\"https://akhilesdf6.github.io/akhil-govt-job-tracker/\">View all alerts on dashboard</a>",
-                "━━━━━━━━━━━━━━━━━━"
+                "📊 <a href=\"https://akhilesdf6.github.io/akhil-govt-job-tracker/\">Open Job Tracker Dashboard</a>",
+                "",
+                "<i>Auto-detected notice. Eligibility and application status are not yet verified.</i>"
             ]
             send_telegram("\n".join(card))
     with open("seen_ids.json","w",encoding="utf-8") as f:
