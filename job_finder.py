@@ -138,29 +138,25 @@ def main():
     new = [j for j in jobs if j["id"] not in old]
     if new:
         for j in new:
-            # Bold, scannable HTML alert with the official notice link.
-            authority = html.escape(j["authority"])
-            title = html.escape(j["title"])
+            # Clean, compact Telegram alert. Keep only useful fields; avoid repetitive unverified placeholders.
+            authority = html.escape(" ".join(j["authority"].split()))
+            title = html.escape(" ".join(j["title"].split())[:140])
             category = html.escape(j["category"])
             notice_url = html.escape(j["url"], quote=True)
             card = [
-                "🔔 <b>AKHIL GOVT JOB ALERT</b>",
-                "🆕 <b>പുതിയ ജോലി അറിയിപ്പ്</b>",
+                "🚨 <b>NEW GOVERNMENT JOB ALERT</b>",
+                "━━━━━━━━━━━━━━━━━━",
+                f"💼 <b>{title}</b>",
                 "",
-                f"🏛️ <b>വകുപ്പ്:</b> {authority}",
-                f"💼 <b>തസ്തിക / Post:</b> {title}",
-                f"📂 <b>വിഭാഗം:</b> {category}",
+                f"🏛️ <b>Department:</b> {authority}",
+                f"📂 <b>Category:</b> {category}",
                 "",
-                "🎓 <b>യോഗ്യത:</b> വിജ്ഞാപനത്തിൽ പരിശോധിക്കുക",
-                "🎂 <b>പ്രായപരിധി:</b> വിജ്ഞാപനത്തിൽ പരിശോധിക്കുക",
-                "🏷️ <b>SC ഇളവ് / സംവരണം:</b> വിജ്ഞാപനത്തിൽ പരിശോധിക്കുക",
-                "💰 <b>ശമ്പളം:</b> വിജ്ഞാപനത്തിൽ പരിശോധിക്കുക",
-                "📅 <b>അവസാന തീയതി:</b> സ്ഥിരീകരിച്ചിട്ടില്ല",
+                f"🔗 <a href=\"{notice_url}\"><b>OPEN OFFICIAL NOTIFICATION</b></a>",
                 "",
-                f"🔗 <b>നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്ക്:</b> <a href=\"{notice_url}\">ഇവിടെ തുറക്കുക</a>",
+                "⚠️ <b>Before applying:</b> Check qualification, age limit, SC reservation/relaxation, application fee and last date in the official notification.",
                 "",
-                "⚠️ <b>ശ്രദ്ധിക്കുക:</b> ഇത് സാധ്യതയുള്ള അറിയിപ്പാണ്. അപേക്ഷ ഇപ്പോഴും തുറന്നിട്ടുണ്ടോ, യോഗ്യതയുണ്ടോ എന്ന് ഔദ്യോഗിക വിജ്ഞാപനത്തിൽ ഉറപ്പാക്കുക.",
-                "📊 <b>Dashboard:</b> https://akhilesdf6.github.io/akhil-govt-job-tracker/"
+                "📊 <a href=\"https://akhilesdf6.github.io/akhil-govt-job-tracker/\">View all alerts on dashboard</a>",
+                "━━━━━━━━━━━━━━━━━━"
             ]
             send_telegram("\n".join(card))
     with open("seen_ids.json","w",encoding="utf-8") as f:
