@@ -92,12 +92,12 @@ def telegram_eligibility_match(job):
     """
     title = job.get("title", "").lower()
     sc_status = job.get("sc_classification")
-    has_sslc_level = bool(re.search(r"\\b(sslc|10th|tenth|matriculation)\\b", title))
+    has_sslc_level = bool(re.search(r"\b(sslc|10th|tenth|matriculation)\b", title))
     has_sc_signal = sc_status in {"SC_ONLY", "SC_ST_OR_BACKLOG", "SC_RESERVATION_MENTIONED"}
     disqualifying = re.search(
-        r"\\b(plus ?two|higher secondary|degree|graduate|post ?graduate|engineering|"
-        r"b\\.?tech|diploma in (?!dtp)|iti|heavy vehicle|driving licence|driver|"
-        r"constable driver|experience required)\\b", title
+        r"\b(plus ?two|higher secondary|degree|graduate|post ?graduate|engineering|"
+        r"b\.?tech|diploma in (?!dtp)|iti|heavy vehicle|driving licence|driver|"
+        r"constable driver|experience required)\b", title
     )
     return has_sslc_level and has_sc_signal and not disqualifying
 
