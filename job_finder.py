@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 # Broad official-portal monitoring; not an exhaustive vacancy feed.
 SOURCES = [
     {"name":"Kerala PSC","url":"https://www.keralapsc.gov.in/","base":"https://www.keralapsc.gov.in","kind":"Kerala State"},
+    {"name":"Kerala Scheduled Caste Development Department","url":"https://scdd.kerala.gov.in/","base":"https://scdd.kerala.gov.in","kind":"Kerala State SC Development"},
     {"name":"Kerala High Court Main Site","url":"https://highcourt.kerala.gov.in/","base":"https://highcourt.kerala.gov.in","kind":"Kerala State"},
     {"name":"Kerala High Court Recruitment Portal","url":"https://hckrecruitment.keralacourts.in/","base":"https://hckrecruitment.keralacourts.in","kind":"Kerala State"},
     {"name":"Kerala Employment","url":"https://employment.kerala.gov.in/","base":"https://employment.kerala.gov.in","kind":"Kerala State"},
@@ -70,6 +71,17 @@ SESSION.mount("https://", adapter)
 SESSION.mount("http://", adapter)
 SESSION.headers.update({"User-Agent":"AkhilGovtJobTracker/1.3 (official recruitment notice monitor; low-frequency requests)"})
 
+def classify_sc_notice(text):
+    """Classify only explicit SC-focused wording; never infer SC eligibility from general reservation."""
+    t = " ".join(text.lower().replace("scheduled caste", "sc").split())
+    if re.search(r"\\b(sc only|only for sc|sc candidates only|special recruitment (?:for )?sc|sc special recruitment)\\b", t):
+        return "SC_ONLY"
+    if re.search(r"\\b(sc/st|sc & st|sc and st|special recruitment.*sc.*st|backlog.*sc|sc.*backlog)\\b", t):
+        return "SC_ST_OR_BACKLOG"
+    if re.search(r"\\b(sc reservation|reserved for sc|reservation for sc)\\b", t):
+        return "SC_RESERVATION_MENTIONED"
+    return "CHECK_NOTIFICATION"
+
 def get_jobs():
     jobs, errors = [], []
     for source in SOURCES:
@@ -101,6 +113,7 @@ def get_jobs():
                     "id":digest, "authority":source["name"], "title":title[:180],
                     "url":href, "source_page":source["url"], "category":source["kind"],
                     "status":"Possible notice — verify official notification before applying",
+                    "sc_classification":classify_sc_notice(title),
                     "eligibility":"Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
                     "checked_at":datetime.now(timezone.utc).isoformat()
                 })
@@ -127,7 +140,7 @@ def main():
         "jobs":jobs,
         "source_errors":errors,
         "sources_checked":len(SOURCES),
-        "notice":"Broad official-portal keyword monitoring, not exhaustive. Matches are unverified notices, not confirmed eligible vacancies. Read the official notification before applying."
+        "notice":"Broad official-portal keyword monitoring, not exhaustive. SC-only labels require explicit wording in the discovered page text; notices may contain further details in PDFs. Verify every official notification."
     }
     with open("docs/jobs.json","w",encoding="utf-8") as f:
         json.dump(output,f,ensure_ascii=False,indent=2)
