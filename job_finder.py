@@ -155,12 +155,15 @@ def main():
             authority = html.escape(" ".join(j["authority"].split()))
             title = html.escape(" ".join(j["title"].split())[:140])
             category = html.escape(j["category"])
+            sc_label = {"SC_ONLY":"SC-only recruitment","SC_ST_OR_BACKLOG":"SC/ST or backlog notice","SC_RESERVATION_MENTIONED":"SC reservation mentioned","CHECK_NOTIFICATION":"SC eligibility: check official notice"}.get(j.get("sc_classification"), "SC eligibility: check official notice")
+            sc_label = html.escape(sc_label)
             notice_url = html.escape(j["url"], quote=True)
             card = [
                 "GOVERNMENT JOB ALERT",
                 "",
                 f"<b>{title}</b>",
                 f"{authority} | {category}",
+                f"<b>SC status:</b> {sc_label}",
                 "",
                 f"<a href=\"{notice_url}\">View official notification →</a>",
                 "",
