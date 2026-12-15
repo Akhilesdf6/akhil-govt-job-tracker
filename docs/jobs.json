@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:07:27.824084+00:00",
+  "updated_at": "2026-12-15T22:50:30.883786+00:00",
   "jobs": [
     {
       "id": "9dd9fc3735e8ff",
@@ -11,7 +11,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T16:53:13.082580+00:00"
+      "checked_at": "2026-12-15T22:25:55.976945+00:00"
     },
     {
       "id": "15d23df71138ac",
@@ -23,7 +23,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:27.151457+00:00"
+      "checked_at": "2026-12-15T22:29:46.575301+00:00"
     },
     {
       "id": "feaf4884e581c8",
@@ -35,7 +35,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:27.151528+00:00"
+      "checked_at": "2026-12-15T22:29:46.575402+00:00"
     },
     {
       "id": "dbe3d6b7f03e25",
@@ -47,7 +47,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:27.151565+00:00"
+      "checked_at": "2026-12-15T22:29:46.575472+00:00"
     },
     {
       "id": "3eaf428b301a98",
@@ -59,7 +59,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:28.287243+00:00"
+      "checked_at": "2026-12-15T22:29:48.010072+00:00"
     },
     {
       "id": "5bb97f89796218",
@@ -71,7 +71,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:28.287827+00:00"
+      "checked_at": "2026-12-15T22:29:48.011008+00:00"
     },
     {
       "id": "aaa46a56dc84e5",
@@ -83,7 +83,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:28.287972+00:00"
+      "checked_at": "2026-12-15T22:29:48.011247+00:00"
     },
     {
       "id": "0aec309ebb8680",
@@ -95,7 +95,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:28.288050+00:00"
+      "checked_at": "2026-12-15T22:29:48.011374+00:00"
     },
     {
       "id": "d0b356591a87c0",
@@ -107,7 +107,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:28.288542+00:00"
+      "checked_at": "2026-12-15T22:29:48.012151+00:00"
     },
     {
       "id": "15ae00c0527bff",
@@ -119,7 +119,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:30.476479+00:00"
+      "checked_at": "2026-12-15T22:29:50.907954+00:00"
     },
     {
       "id": "27e70dcba665c2",
@@ -131,7 +131,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:30.476997+00:00"
+      "checked_at": "2026-12-15T22:29:50.908813+00:00"
     },
     {
       "id": "68c5bc5d0fd1cd",
@@ -143,7 +143,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:30.477135+00:00"
+      "checked_at": "2026-12-15T22:29:50.909022+00:00"
     },
     {
       "id": "097a8e0f298e2e",
@@ -155,7 +155,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:30.477215+00:00"
+      "checked_at": "2026-12-15T22:29:50.909140+00:00"
     },
     {
       "id": "64c7524480cd56",
@@ -167,7 +167,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:00:30.477624+00:00"
+      "checked_at": "2026-12-15T22:29:50.909851+00:00"
     },
     {
       "id": "74a3d1809a0198",
@@ -179,7 +179,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:22.589644+00:00"
+      "checked_at": "2026-12-15T22:31:44.267047+00:00"
     },
     {
       "id": "bc9dff107619a8",
@@ -191,7 +191,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:22.590267+00:00"
+      "checked_at": "2026-12-15T22:31:44.267978+00:00"
     },
     {
       "id": "620676ba4118ee",
@@ -203,7 +203,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:22.590604+00:00"
+      "checked_at": "2026-12-15T22:31:44.268550+00:00"
     },
     {
       "id": "8e2679a6d7372a",
@@ -215,7 +215,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:22.590939+00:00"
+      "checked_at": "2026-12-15T22:31:44.269178+00:00"
     },
     {
       "id": "d6f859f1859e35",
@@ -227,7 +227,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:22.591139+00:00"
+      "checked_at": "2026-12-15T22:31:44.269519+00:00"
     },
     {
       "id": "aa498bfe5405af",
@@ -239,7 +239,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:22.591175+00:00"
+      "checked_at": "2026-12-15T22:31:44.269577+00:00"
     },
     {
       "id": "7355b9307b5998",
@@ -251,7 +251,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:23.516551+00:00"
+      "checked_at": "2026-12-15T22:31:45.054569+00:00"
     },
     {
       "id": "b9b904f72b2c82",
@@ -263,7 +263,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:23.516633+00:00"
+      "checked_at": "2026-12-15T22:31:45.054689+00:00"
     },
     {
       "id": "a33563b12b01f5",
@@ -275,7 +275,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823263+00:00"
+      "checked_at": "2026-12-15T22:45:20.935194+00:00"
     },
     {
       "id": "aca5c469983e7d",
@@ -287,7 +287,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823318+00:00"
+      "checked_at": "2026-12-15T22:45:20.935280+00:00"
     },
     {
       "id": "d5129be7f01808",
@@ -299,7 +299,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823353+00:00"
+      "checked_at": "2026-12-15T22:45:20.935341+00:00"
     },
     {
       "id": "b66c8a9626a611",
@@ -311,7 +311,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823387+00:00"
+      "checked_at": "2026-12-15T22:45:20.935399+00:00"
     },
     {
       "id": "20e2b348d9a5aa",
@@ -323,7 +323,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823421+00:00"
+      "checked_at": "2026-12-15T22:45:20.935469+00:00"
     },
     {
       "id": "d1645c6c0e96c9",
@@ -335,7 +335,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823677+00:00"
+      "checked_at": "2026-12-15T22:45:20.935879+00:00"
     },
     {
       "id": "478d5ee0e436ae",
@@ -347,7 +347,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823714+00:00"
+      "checked_at": "2026-12-15T22:45:20.935934+00:00"
     },
     {
       "id": "361fb6d30e6b9f",
@@ -359,7 +359,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823766+00:00"
+      "checked_at": "2026-12-15T22:45:20.936016+00:00"
     },
     {
       "id": "d3814775ccc14f",
@@ -371,7 +371,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823798+00:00"
+      "checked_at": "2026-12-15T22:45:20.936066+00:00"
     },
     {
       "id": "187b25b6df04c0",
@@ -383,7 +383,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823870+00:00"
+      "checked_at": "2026-12-15T22:45:20.936183+00:00"
     },
     {
       "id": "96558c5287de7b",
@@ -395,7 +395,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823905+00:00"
+      "checked_at": "2026-12-15T22:45:20.936237+00:00"
     },
     {
       "id": "c97e86be8b32ec",
@@ -407,7 +407,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823936+00:00"
+      "checked_at": "2026-12-15T22:45:20.936286+00:00"
     },
     {
       "id": "70387fab032b9d",
@@ -419,7 +419,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.823987+00:00"
+      "checked_at": "2026-12-15T22:45:20.936369+00:00"
     },
     {
       "id": "f242c76c1fafeb",
@@ -431,7 +431,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824015+00:00"
+      "checked_at": "2026-12-15T22:45:20.936415+00:00"
     },
     {
       "id": "6269e27072694a",
@@ -443,7 +443,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824045+00:00"
+      "checked_at": "2026-12-15T22:45:20.936476+00:00"
     },
     {
       "id": "577f23a020205c",
@@ -455,7 +455,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824108+00:00"
+      "checked_at": "2026-12-15T22:45:20.936563+00:00"
     },
     {
       "id": "43c0540af04311",
@@ -467,7 +467,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824151+00:00"
+      "checked_at": "2026-12-15T22:45:20.936607+00:00"
     },
     {
       "id": "d18f7935cae2cc",
@@ -479,7 +479,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824184+00:00"
+      "checked_at": "2026-12-15T22:45:20.936654+00:00"
     },
     {
       "id": "a61238e7a4510a",
@@ -491,7 +491,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824259+00:00"
+      "checked_at": "2026-12-15T22:45:20.936767+00:00"
     },
     {
       "id": "1935b58854579c",
@@ -503,7 +503,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824294+00:00"
+      "checked_at": "2026-12-15T22:45:20.936821+00:00"
     },
     {
       "id": "f523f71eba6a6e",
@@ -515,7 +515,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824327+00:00"
+      "checked_at": "2026-12-15T22:45:20.936869+00:00"
     },
     {
       "id": "44f2e5bab5bf06",
@@ -527,7 +527,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824372+00:00"
+      "checked_at": "2026-12-15T22:45:20.936939+00:00"
     },
     {
       "id": "449a29deb243c3",
@@ -539,7 +539,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824406+00:00"
+      "checked_at": "2026-12-15T22:45:20.936992+00:00"
     },
     {
       "id": "29dffdf4f2a412",
@@ -551,7 +551,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824436+00:00"
+      "checked_at": "2026-12-15T22:45:20.937040+00:00"
     },
     {
       "id": "2da98351143cb8",
@@ -563,7 +563,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824472+00:00"
+      "checked_at": "2026-12-15T22:45:20.937097+00:00"
     },
     {
       "id": "9e57ac90cffb94",
@@ -575,7 +575,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824542+00:00"
+      "checked_at": "2026-12-15T22:45:20.937203+00:00"
     },
     {
       "id": "d26307f179f3a3",
@@ -587,7 +587,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824569+00:00"
+      "checked_at": "2026-12-15T22:45:20.937247+00:00"
     },
     {
       "id": "97305865bde357",
@@ -599,7 +599,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824598+00:00"
+      "checked_at": "2026-12-15T22:45:20.937293+00:00"
     },
     {
       "id": "d7e0fb2ac55673",
@@ -611,7 +611,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824647+00:00"
+      "checked_at": "2026-12-15T22:45:20.937373+00:00"
     },
     {
       "id": "1d472af0e8d912",
@@ -623,7 +623,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824673+00:00"
+      "checked_at": "2026-12-15T22:45:20.937417+00:00"
     },
     {
       "id": "d87a98754cae1b",
@@ -635,7 +635,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824769+00:00"
+      "checked_at": "2026-12-15T22:45:20.937600+00:00"
     },
     {
       "id": "7126ea20a6ac31",
@@ -647,7 +647,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824801+00:00"
+      "checked_at": "2026-12-15T22:45:20.937651+00:00"
     },
     {
       "id": "b9af367453c027",
@@ -659,7 +659,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824863+00:00"
+      "checked_at": "2026-12-15T22:45:20.937753+00:00"
     },
     {
       "id": "27a95c7b8145f3",
@@ -671,7 +671,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824889+00:00"
+      "checked_at": "2026-12-15T22:45:20.937797+00:00"
     },
     {
       "id": "d45b9ab0cd19f2",
@@ -683,7 +683,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824919+00:00"
+      "checked_at": "2026-12-15T22:45:20.937844+00:00"
     },
     {
       "id": "ad41b291232c5e",
@@ -695,7 +695,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.824997+00:00"
+      "checked_at": "2026-12-15T22:45:20.937974+00:00"
     },
     {
       "id": "90a0ac61b22249",
@@ -707,7 +707,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825029+00:00"
+      "checked_at": "2026-12-15T22:45:20.938026+00:00"
     },
     {
       "id": "465b2bf6331e69",
@@ -719,7 +719,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825057+00:00"
+      "checked_at": "2026-12-15T22:45:20.938070+00:00"
     },
     {
       "id": "d03fd93311fcf9",
@@ -731,7 +731,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825146+00:00"
+      "checked_at": "2026-12-15T22:45:20.938197+00:00"
     },
     {
       "id": "63e671457c2127",
@@ -743,7 +743,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825180+00:00"
+      "checked_at": "2026-12-15T22:45:20.938249+00:00"
     },
     {
       "id": "629e5807bc374d",
@@ -755,7 +755,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825211+00:00"
+      "checked_at": "2026-12-15T22:45:20.938294+00:00"
     },
     {
       "id": "61abaf295612a7",
@@ -767,7 +767,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825279+00:00"
+      "checked_at": "2026-12-15T22:45:20.938407+00:00"
     },
     {
       "id": "2461aa0456f30c",
@@ -779,7 +779,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825310+00:00"
+      "checked_at": "2026-12-15T22:45:20.938469+00:00"
     },
     {
       "id": "2a7df1a03ba46b",
@@ -791,7 +791,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825368+00:00"
+      "checked_at": "2026-12-15T22:45:20.938567+00:00"
     },
     {
       "id": "30fbaee6870ae2",
@@ -803,7 +803,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825395+00:00"
+      "checked_at": "2026-12-15T22:45:20.938612+00:00"
     },
     {
       "id": "333e29e669345d",
@@ -815,7 +815,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825561+00:00"
+      "checked_at": "2026-12-15T22:45:20.938876+00:00"
     },
     {
       "id": "15fd3c37be2ea8",
@@ -827,7 +827,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825593+00:00"
+      "checked_at": "2026-12-15T22:45:20.938931+00:00"
     },
     {
       "id": "e8010f5e699aa3",
@@ -839,7 +839,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825672+00:00"
+      "checked_at": "2026-12-15T22:45:20.939071+00:00"
     },
     {
       "id": "3f6cb9085b1fc5",
@@ -851,7 +851,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825717+00:00"
+      "checked_at": "2026-12-15T22:45:20.939142+00:00"
     },
     {
       "id": "de19687761e7a2",
@@ -863,7 +863,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825847+00:00"
+      "checked_at": "2026-12-15T22:45:20.939351+00:00"
     },
     {
       "id": "1778cee191772c",
@@ -875,7 +875,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825879+00:00"
+      "checked_at": "2026-12-15T22:45:20.939404+00:00"
     },
     {
       "id": "f43bfd256ff57b",
@@ -887,7 +887,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825948+00:00"
+      "checked_at": "2026-12-15T22:45:20.939533+00:00"
     },
     {
       "id": "3e537d6419a46f",
@@ -899,7 +899,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.825986+00:00"
+      "checked_at": "2026-12-15T22:45:20.939594+00:00"
     },
     {
       "id": "a6cb18fabaf76f",
@@ -911,7 +911,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826021+00:00"
+      "checked_at": "2026-12-15T22:45:20.939650+00:00"
     },
     {
       "id": "9ff9ded472ba13",
@@ -923,7 +923,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826114+00:00"
+      "checked_at": "2026-12-15T22:45:20.939796+00:00"
     },
     {
       "id": "a8c90ffd78f5e3",
@@ -935,7 +935,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826162+00:00"
+      "checked_at": "2026-12-15T22:45:20.939848+00:00"
     },
     {
       "id": "e21e02903ca61f",
@@ -947,7 +947,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826225+00:00"
+      "checked_at": "2026-12-15T22:45:20.939944+00:00"
     },
     {
       "id": "f32c84c6c65148",
@@ -959,7 +959,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826258+00:00"
+      "checked_at": "2026-12-15T22:45:20.939995+00:00"
     },
     {
       "id": "48c2d7b5df34fb",
@@ -971,7 +971,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826355+00:00"
+      "checked_at": "2026-12-15T22:45:20.940152+00:00"
     },
     {
       "id": "53d63e42711409",
@@ -983,7 +983,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826386+00:00"
+      "checked_at": "2026-12-15T22:45:20.940263+00:00"
     },
     {
       "id": "9eb5cdf44fe445",
@@ -995,7 +995,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826451+00:00"
+      "checked_at": "2026-12-15T22:45:20.940385+00:00"
     },
     {
       "id": "8c08f7977f85f1",
@@ -1007,7 +1007,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826502+00:00"
+      "checked_at": "2026-12-15T22:45:20.940480+00:00"
     },
     {
       "id": "e353134ef160d4",
@@ -1019,7 +1019,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826530+00:00"
+      "checked_at": "2026-12-15T22:45:20.940531+00:00"
     },
     {
       "id": "3c12f67dcc99f9",
@@ -1031,7 +1031,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826661+00:00"
+      "checked_at": "2026-12-15T22:45:20.940742+00:00"
     },
     {
       "id": "8a9951c1e241a2",
@@ -1043,7 +1043,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826693+00:00"
+      "checked_at": "2026-12-15T22:45:20.940801+00:00"
     },
     {
       "id": "912b225860b85d",
@@ -1055,7 +1055,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826783+00:00"
+      "checked_at": "2026-12-15T22:45:20.940947+00:00"
     },
     {
       "id": "5d269851d4173e",
@@ -1067,7 +1067,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.826815+00:00"
+      "checked_at": "2026-12-15T22:45:20.941002+00:00"
     },
     {
       "id": "740f758fd10860",
@@ -1079,7 +1079,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827162+00:00"
+      "checked_at": "2026-12-15T22:45:20.941671+00:00"
     },
     {
       "id": "9640ac7b10a649",
@@ -1091,7 +1091,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827198+00:00"
+      "checked_at": "2026-12-15T22:45:20.941736+00:00"
     },
     {
       "id": "13b639bbf079bc",
@@ -1103,7 +1103,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827250+00:00"
+      "checked_at": "2026-12-15T22:45:20.941817+00:00"
     },
     {
       "id": "37b3018e44c666",
@@ -1115,7 +1115,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827278+00:00"
+      "checked_at": "2026-12-15T22:45:20.941864+00:00"
     },
     {
       "id": "ddeab16d8c5e96",
@@ -1127,7 +1127,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827332+00:00"
+      "checked_at": "2026-12-15T22:45:20.941952+00:00"
     },
     {
       "id": "41b610235f1efc",
@@ -1139,7 +1139,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827367+00:00"
+      "checked_at": "2026-12-15T22:45:20.942008+00:00"
     },
     {
       "id": "49e9515213809c",
@@ -1151,7 +1151,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827414+00:00"
+      "checked_at": "2026-12-15T22:45:20.942086+00:00"
     },
     {
       "id": "5e08789b9ebe5d",
@@ -1163,7 +1163,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827440+00:00"
+      "checked_at": "2026-12-15T22:45:20.942129+00:00"
     },
     {
       "id": "ae304bd2269d8e",
@@ -1175,7 +1175,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827496+00:00"
+      "checked_at": "2026-12-15T22:45:20.942217+00:00"
     },
     {
       "id": "fb8131fd04e3ec",
@@ -1187,7 +1187,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827532+00:00"
+      "checked_at": "2026-12-15T22:45:20.942274+00:00"
     },
     {
       "id": "dc207c445b3fd7",
@@ -1199,7 +1199,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827600+00:00"
+      "checked_at": "2026-12-15T22:45:20.942386+00:00"
     },
     {
       "id": "2a63b7be33634d",
@@ -1211,7 +1211,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827632+00:00"
+      "checked_at": "2026-12-15T22:45:20.942437+00:00"
     },
     {
       "id": "f95b39036029d5",
@@ -1223,7 +1223,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827697+00:00"
+      "checked_at": "2026-12-15T22:45:20.942562+00:00"
     },
     {
       "id": "995933794dbf2f",
@@ -1235,7 +1235,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827728+00:00"
+      "checked_at": "2026-12-15T22:45:20.942614+00:00"
     },
     {
       "id": "6837a232e1c372",
@@ -1247,7 +1247,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827792+00:00"
+      "checked_at": "2026-12-15T22:45:20.942719+00:00"
     },
     {
       "id": "67cfbc95870349",
@@ -1259,7 +1259,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827822+00:00"
+      "checked_at": "2026-12-15T22:45:20.942768+00:00"
     },
     {
       "id": "07bb0d3c8d3f45",
@@ -1271,7 +1271,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827866+00:00"
+      "checked_at": "2026-12-15T22:45:20.942840+00:00"
     },
     {
       "id": "5827e4f4c958e1",
@@ -1283,7 +1283,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827890+00:00"
+      "checked_at": "2026-12-15T22:45:20.942878+00:00"
     },
     {
       "id": "55c8046b97549f",
@@ -1295,7 +1295,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.827933+00:00"
+      "checked_at": "2026-12-15T22:45:20.942947+00:00"
     },
     {
       "id": "82b7c99850d9e2",
@@ -1307,7 +1307,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828012+00:00"
+      "checked_at": "2026-12-15T22:45:20.943074+00:00"
     },
     {
       "id": "186631b11fb59b",
@@ -1319,7 +1319,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828042+00:00"
+      "checked_at": "2026-12-15T22:45:20.943123+00:00"
     },
     {
       "id": "4268bb5b534de9",
@@ -1331,7 +1331,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828195+00:00"
+      "checked_at": "2026-12-15T22:45:20.943317+00:00"
     },
     {
       "id": "faa099f8580389",
@@ -1343,7 +1343,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828277+00:00"
+      "checked_at": "2026-12-15T22:45:20.943439+00:00"
     },
     {
       "id": "58e0279adbbc2b",
@@ -1355,7 +1355,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828309+00:00"
+      "checked_at": "2026-12-15T22:45:20.943507+00:00"
     },
     {
       "id": "e7e0c4264747e8",
@@ -1367,7 +1367,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828406+00:00"
+      "checked_at": "2026-12-15T22:45:20.943651+00:00"
     },
     {
       "id": "8e85251ec3cd62",
@@ -1379,7 +1379,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828429+00:00"
+      "checked_at": "2026-12-15T22:45:20.943690+00:00"
     },
     {
       "id": "6ee37835124ce7",
@@ -1391,7 +1391,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828512+00:00"
+      "checked_at": "2026-12-15T22:45:20.943821+00:00"
     },
     {
       "id": "fb865d78b44b99",
@@ -1403,7 +1403,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828544+00:00"
+      "checked_at": "2026-12-15T22:45:20.943872+00:00"
     },
     {
       "id": "34f47065d0b69b",
@@ -1415,7 +1415,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828622+00:00"
+      "checked_at": "2026-12-15T22:45:20.943994+00:00"
     },
     {
       "id": "e44ef097d70f3a",
@@ -1427,7 +1427,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828715+00:00"
+      "checked_at": "2026-12-15T22:45:20.944136+00:00"
     },
     {
       "id": "4148d76428683a",
@@ -1439,7 +1439,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828740+00:00"
+      "checked_at": "2026-12-15T22:45:20.944176+00:00"
     },
     {
       "id": "7d2d083e6b5891",
@@ -1451,7 +1451,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828800+00:00"
+      "checked_at": "2026-12-15T22:45:20.944263+00:00"
     },
     {
       "id": "c91eb5a72ed376",
@@ -1463,7 +1463,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828825+00:00"
+      "checked_at": "2026-12-15T22:45:20.944304+00:00"
     },
     {
       "id": "d3d5a2627e7099",
@@ -1475,7 +1475,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828849+00:00"
+      "checked_at": "2026-12-15T22:45:20.944356+00:00"
     },
     {
       "id": "718f7bbb224ce2",
@@ -1487,7 +1487,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828889+00:00"
+      "checked_at": "2026-12-15T22:45:20.944480+00:00"
     },
     {
       "id": "e441feaf2e9f5f",
@@ -1499,7 +1499,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828912+00:00"
+      "checked_at": "2026-12-15T22:45:20.944533+00:00"
     },
     {
       "id": "d0ef0b63ebc06d",
@@ -1511,7 +1511,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.828975+00:00"
+      "checked_at": "2026-12-15T22:45:20.944642+00:00"
     },
     {
       "id": "16d0ef9e70f3fa",
@@ -1523,7 +1523,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829008+00:00"
+      "checked_at": "2026-12-15T22:45:20.944701+00:00"
     },
     {
       "id": "cb5ab6089e365b",
@@ -1535,7 +1535,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829160+00:00"
+      "checked_at": "2026-12-15T22:45:20.944922+00:00"
     },
     {
       "id": "e19179c3b16e15",
@@ -1547,7 +1547,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829184+00:00"
+      "checked_at": "2026-12-15T22:45:20.944960+00:00"
     },
     {
       "id": "ebd47e81684f7d",
@@ -1559,7 +1559,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829226+00:00"
+      "checked_at": "2026-12-15T22:45:20.945024+00:00"
     },
     {
       "id": "c00b22849af7e6",
@@ -1571,7 +1571,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829248+00:00"
+      "checked_at": "2026-12-15T22:45:20.945061+00:00"
     },
     {
       "id": "47b3648526b3ae",
@@ -1583,7 +1583,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829320+00:00"
+      "checked_at": "2026-12-15T22:45:20.945180+00:00"
     },
     {
       "id": "c9972ae41bb827",
@@ -1595,7 +1595,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829342+00:00"
+      "checked_at": "2026-12-15T22:45:20.945217+00:00"
     },
     {
       "id": "9e83ee340dd5c2",
@@ -1607,7 +1607,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829525+00:00"
+      "checked_at": "2026-12-15T22:45:20.945529+00:00"
     },
     {
       "id": "787d1f6f193088",
@@ -1619,7 +1619,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829547+00:00"
+      "checked_at": "2026-12-15T22:45:20.945567+00:00"
     },
     {
       "id": "b2afa5929a0ad9",
@@ -1631,7 +1631,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829590+00:00"
+      "checked_at": "2026-12-15T22:45:20.945637+00:00"
     },
     {
       "id": "2f6fec1dbcf832",
@@ -1643,7 +1643,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829611+00:00"
+      "checked_at": "2026-12-15T22:45:20.945673+00:00"
     },
     {
       "id": "5263f72f409666",
@@ -1655,7 +1655,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829646+00:00"
+      "checked_at": "2026-12-15T22:45:20.945730+00:00"
     },
     {
       "id": "cda25ddeff90d1",
@@ -1667,7 +1667,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829669+00:00"
+      "checked_at": "2026-12-15T22:45:20.945766+00:00"
     },
     {
       "id": "61fc7b397e68ae",
@@ -1679,7 +1679,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829711+00:00"
+      "checked_at": "2026-12-15T22:45:20.945834+00:00"
     },
     {
       "id": "27aa3e60decde6",
@@ -1691,7 +1691,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829732+00:00"
+      "checked_at": "2026-12-15T22:45:20.945870+00:00"
     },
     {
       "id": "351cc730fa69cb",
@@ -1703,7 +1703,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829797+00:00"
+      "checked_at": "2026-12-15T22:45:20.945976+00:00"
     },
     {
       "id": "891f94dac6cb4d",
@@ -1715,7 +1715,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829820+00:00"
+      "checked_at": "2026-12-15T22:45:20.946013+00:00"
     },
     {
       "id": "1a0b7a83a50015",
@@ -1727,7 +1727,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829928+00:00"
+      "checked_at": "2026-12-15T22:45:20.946179+00:00"
     },
     {
       "id": "2c46870b7996a1",
@@ -1739,7 +1739,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829950+00:00"
+      "checked_at": "2026-12-15T22:45:20.946215+00:00"
     },
     {
       "id": "2f9a971cd975ab",
@@ -1751,7 +1751,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.829988+00:00"
+      "checked_at": "2026-12-15T22:45:20.946279+00:00"
     },
     {
       "id": "dacf57452e8bf7",
@@ -1763,7 +1763,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830009+00:00"
+      "checked_at": "2026-12-15T22:45:20.946315+00:00"
     },
     {
       "id": "1131f5c7a3977c",
@@ -1775,7 +1775,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830070+00:00"
+      "checked_at": "2026-12-15T22:45:20.946418+00:00"
     },
     {
       "id": "b094642a88fefd",
@@ -1787,7 +1787,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830091+00:00"
+      "checked_at": "2026-12-15T22:45:20.946470+00:00"
     },
     {
       "id": "211999867b2b37",
@@ -1799,7 +1799,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830232+00:00"
+      "checked_at": "2026-12-15T22:45:20.946681+00:00"
     },
     {
       "id": "0a0171f2bebefb",
@@ -1811,7 +1811,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830258+00:00"
+      "checked_at": "2026-12-15T22:45:20.946722+00:00"
     },
     {
       "id": "2c8da74199fb35",
@@ -1823,7 +1823,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830283+00:00"
+      "checked_at": "2026-12-15T22:45:20.946762+00:00"
     },
     {
       "id": "930762581d472e",
@@ -1835,7 +1835,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830307+00:00"
+      "checked_at": "2026-12-15T22:45:20.946801+00:00"
     },
     {
       "id": "aae99b87d4c839",
@@ -1847,7 +1847,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830365+00:00"
+      "checked_at": "2026-12-15T22:45:20.946895+00:00"
     },
     {
       "id": "dc017c8d701945",
@@ -1859,7 +1859,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830410+00:00"
+      "checked_at": "2026-12-15T22:45:20.946967+00:00"
     },
     {
       "id": "318e2b0b6f4d69",
@@ -1871,7 +1871,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830431+00:00"
+      "checked_at": "2026-12-15T22:45:20.947004+00:00"
     },
     {
       "id": "a483af9d1a21dc",
@@ -1883,7 +1883,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830535+00:00"
+      "checked_at": "2026-12-15T22:45:20.947170+00:00"
     },
     {
       "id": "bacd63a812547d",
@@ -1895,7 +1895,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830557+00:00"
+      "checked_at": "2026-12-15T22:45:20.947208+00:00"
     },
     {
       "id": "2a1f5b6b6be16b",
@@ -1907,7 +1907,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830617+00:00"
+      "checked_at": "2026-12-15T22:45:20.947305+00:00"
     },
     {
       "id": "5d432c17a88060",
@@ -1919,7 +1919,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830657+00:00"
+      "checked_at": "2026-12-15T22:45:20.947369+00:00"
     },
     {
       "id": "cdd0813095692a",
@@ -1931,7 +1931,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830678+00:00"
+      "checked_at": "2026-12-15T22:45:20.947404+00:00"
     },
     {
       "id": "301485a9f89dc1",
@@ -1943,7 +1943,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830753+00:00"
+      "checked_at": "2026-12-15T22:45:20.947544+00:00"
     },
     {
       "id": "6bcc904886c463",
@@ -1955,7 +1955,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830775+00:00"
+      "checked_at": "2026-12-15T22:45:20.947582+00:00"
     },
     {
       "id": "0884a4746adebc",
@@ -1967,7 +1967,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830816+00:00"
+      "checked_at": "2026-12-15T22:45:20.947653+00:00"
     },
     {
       "id": "18e6d3c4888698",
@@ -1979,7 +1979,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830838+00:00"
+      "checked_at": "2026-12-15T22:45:20.947689+00:00"
     },
     {
       "id": "37d49ebe9b412b",
@@ -1991,7 +1991,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830914+00:00"
+      "checked_at": "2026-12-15T22:45:20.947810+00:00"
     },
     {
       "id": "26b35919840599",
@@ -2003,7 +2003,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830935+00:00"
+      "checked_at": "2026-12-15T22:45:20.947847+00:00"
     },
     {
       "id": "6a145c44daa577",
@@ -2015,7 +2015,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830972+00:00"
+      "checked_at": "2026-12-15T22:45:20.947911+00:00"
     },
     {
       "id": "363a4675312d43",
@@ -2027,7 +2027,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.830993+00:00"
+      "checked_at": "2026-12-15T22:45:20.947947+00:00"
     },
     {
       "id": "311cf56ad0b4e1",
@@ -2039,7 +2039,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831040+00:00"
+      "checked_at": "2026-12-15T22:45:20.948025+00:00"
     },
     {
       "id": "9d2b6d4b8201d3",
@@ -2051,7 +2051,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831062+00:00"
+      "checked_at": "2026-12-15T22:45:20.948061+00:00"
     },
     {
       "id": "b9c768a8c25d5d",
@@ -2063,7 +2063,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831099+00:00"
+      "checked_at": "2026-12-15T22:45:20.948124+00:00"
     },
     {
       "id": "30a54fd9ede387",
@@ -2075,7 +2075,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831120+00:00"
+      "checked_at": "2026-12-15T22:45:20.948160+00:00"
     },
     {
       "id": "8adbef87b023cb",
@@ -2087,7 +2087,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831156+00:00"
+      "checked_at": "2026-12-15T22:45:20.948197+00:00"
     },
     {
       "id": "dcac4db072e44b",
@@ -2099,7 +2099,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831179+00:00"
+      "checked_at": "2026-12-15T22:45:20.948232+00:00"
     },
     {
       "id": "fd25c219b3c801",
@@ -2111,7 +2111,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831243+00:00"
+      "checked_at": "2026-12-15T22:45:20.948333+00:00"
     },
     {
       "id": "c153d82b66f72f",
@@ -2123,7 +2123,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831264+00:00"
+      "checked_at": "2026-12-15T22:45:20.948368+00:00"
     },
     {
       "id": "f8eee33e2e8bfd",
@@ -2135,7 +2135,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831313+00:00"
+      "checked_at": "2026-12-15T22:45:20.948448+00:00"
     },
     {
       "id": "dbc92accd399be",
@@ -2147,7 +2147,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831335+00:00"
+      "checked_at": "2026-12-15T22:45:20.948501+00:00"
     },
     {
       "id": "c020e347eedf68",
@@ -2159,7 +2159,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831357+00:00"
+      "checked_at": "2026-12-15T22:45:20.948539+00:00"
     },
     {
       "id": "3e0d1242cd6f96",
@@ -2171,7 +2171,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831377+00:00"
+      "checked_at": "2026-12-15T22:45:20.948575+00:00"
     },
     {
       "id": "0eff1b6a0b8454",
@@ -2183,7 +2183,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831400+00:00"
+      "checked_at": "2026-12-15T22:45:20.948611+00:00"
     },
     {
       "id": "b662ac2e47b9ca",
@@ -2195,7 +2195,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831420+00:00"
+      "checked_at": "2026-12-15T22:45:20.948646+00:00"
     },
     {
       "id": "4362042738a37e",
@@ -2207,7 +2207,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831459+00:00"
+      "checked_at": "2026-12-15T22:45:20.948709+00:00"
     },
     {
       "id": "9a3dc00f81fdc7",
@@ -2219,7 +2219,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831480+00:00"
+      "checked_at": "2026-12-15T22:45:20.948744+00:00"
     },
     {
       "id": "4fb7c836870add",
@@ -2231,7 +2231,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831574+00:00"
+      "checked_at": "2026-12-15T22:45:20.948890+00:00"
     },
     {
       "id": "9e6d49c064c5e8",
@@ -2243,7 +2243,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831596+00:00"
+      "checked_at": "2026-12-15T22:45:20.948926+00:00"
     },
     {
       "id": "413c5b21a82401",
@@ -2255,7 +2255,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831813+00:00"
+      "checked_at": "2026-12-15T22:45:20.949270+00:00"
     },
     {
       "id": "41209a66376a2c",
@@ -2267,7 +2267,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831837+00:00"
+      "checked_at": "2026-12-15T22:45:20.949308+00:00"
     },
     {
       "id": "056c6b9a98d1a1",
@@ -2279,7 +2279,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831939+00:00"
+      "checked_at": "2026-12-15T22:45:20.949486+00:00"
     },
     {
       "id": "52ce0fbf829f82",
@@ -2291,7 +2291,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.831962+00:00"
+      "checked_at": "2026-12-15T22:45:20.949525+00:00"
     },
     {
       "id": "1ba1c247a01e02",
@@ -2303,7 +2303,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832039+00:00"
+      "checked_at": "2026-12-15T22:45:20.949647+00:00"
     },
     {
       "id": "8b169d376340fa",
@@ -2315,7 +2315,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832071+00:00"
+      "checked_at": "2026-12-15T22:45:20.949684+00:00"
     },
     {
       "id": "276444a0510807",
@@ -2327,7 +2327,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832112+00:00"
+      "checked_at": "2026-12-15T22:45:20.949741+00:00"
     },
     {
       "id": "240ee21b3a4960",
@@ -2339,7 +2339,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832149+00:00"
+      "checked_at": "2026-12-15T22:45:20.949777+00:00"
     },
     {
       "id": "0c7794626ac405",
@@ -2351,7 +2351,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832207+00:00"
+      "checked_at": "2026-12-15T22:45:20.949854+00:00"
     },
     {
       "id": "dfc0d61b5b313f",
@@ -2363,7 +2363,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832242+00:00"
+      "checked_at": "2026-12-15T22:45:20.949905+00:00"
     },
     {
       "id": "0a6f6e74433af1",
@@ -2375,7 +2375,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832284+00:00"
+      "checked_at": "2026-12-15T22:45:20.949964+00:00"
     },
     {
       "id": "b05ad551d97bf7",
@@ -2387,7 +2387,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832322+00:00"
+      "checked_at": "2026-12-15T22:45:20.950024+00:00"
     },
     {
       "id": "e6cd83da5a275a",
@@ -2399,7 +2399,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832345+00:00"
+      "checked_at": "2026-12-15T22:45:20.950061+00:00"
     },
     {
       "id": "eac570a168a511",
@@ -2411,7 +2411,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832385+00:00"
+      "checked_at": "2026-12-15T22:45:20.950124+00:00"
     },
     {
       "id": "a9c2e44e211131",
@@ -2423,7 +2423,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832407+00:00"
+      "checked_at": "2026-12-15T22:45:20.950161+00:00"
     },
     {
       "id": "fa3b2b33d7c434",
@@ -2435,7 +2435,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832552+00:00"
+      "checked_at": "2026-12-15T22:45:20.950386+00:00"
     },
     {
       "id": "95b75d87048140",
@@ -2447,7 +2447,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832574+00:00"
+      "checked_at": "2026-12-15T22:45:20.950422+00:00"
     },
     {
       "id": "d2d8b2188e85b7",
@@ -2459,7 +2459,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832631+00:00"
+      "checked_at": "2026-12-15T22:45:20.950533+00:00"
     },
     {
       "id": "f3c9887ac5ac81",
@@ -2471,7 +2471,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832666+00:00"
+      "checked_at": "2026-12-15T22:45:20.950591+00:00"
     },
     {
       "id": "ab54e2888601ad",
@@ -2483,7 +2483,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832687+00:00"
+      "checked_at": "2026-12-15T22:45:20.950627+00:00"
     },
     {
       "id": "05281e2e112611",
@@ -2495,7 +2495,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832745+00:00"
+      "checked_at": "2026-12-15T22:45:20.950717+00:00"
     },
     {
       "id": "75850b819199ab",
@@ -2507,7 +2507,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832767+00:00"
+      "checked_at": "2026-12-15T22:45:20.950752+00:00"
     },
     {
       "id": "41285b07b831eb",
@@ -2519,7 +2519,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832848+00:00"
+      "checked_at": "2026-12-15T22:45:20.950877+00:00"
     },
     {
       "id": "dfa13e21e4eddd",
@@ -2531,7 +2531,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832870+00:00"
+      "checked_at": "2026-12-15T22:45:20.950912+00:00"
     },
     {
       "id": "3036efc19e36af",
@@ -2543,7 +2543,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832904+00:00"
+      "checked_at": "2026-12-15T22:45:20.950968+00:00"
     },
     {
       "id": "d8ba1dc98701e4",
@@ -2555,7 +2555,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832925+00:00"
+      "checked_at": "2026-12-15T22:45:20.951004+00:00"
     },
     {
       "id": "7cb2efb99b2e90",
@@ -2567,7 +2567,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832959+00:00"
+      "checked_at": "2026-12-15T22:45:20.951060+00:00"
     },
     {
       "id": "87bd8119a0efc0",
@@ -2579,7 +2579,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.832980+00:00"
+      "checked_at": "2026-12-15T22:45:20.951096+00:00"
     },
     {
       "id": "fe021c23f07780",
@@ -2591,7 +2591,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833014+00:00"
+      "checked_at": "2026-12-15T22:45:20.951152+00:00"
     },
     {
       "id": "40035334645148",
@@ -2603,7 +2603,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833034+00:00"
+      "checked_at": "2026-12-15T22:45:20.951188+00:00"
     },
     {
       "id": "5fb31e601c32a8",
@@ -2615,7 +2615,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833068+00:00"
+      "checked_at": "2026-12-15T22:45:20.951250+00:00"
     },
     {
       "id": "530c13c7b5ad7b",
@@ -2627,7 +2627,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833089+00:00"
+      "checked_at": "2026-12-15T22:45:20.951285+00:00"
     },
     {
       "id": "39e778c6aab101",
@@ -2639,7 +2639,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833132+00:00"
+      "checked_at": "2026-12-15T22:45:20.951341+00:00"
     },
     {
       "id": "a0d399ee3ba84d",
@@ -2651,7 +2651,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833159+00:00"
+      "checked_at": "2026-12-15T22:45:20.951377+00:00"
     },
     {
       "id": "e9b7db50c3505e",
@@ -2663,7 +2663,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833196+00:00"
+      "checked_at": "2026-12-15T22:45:20.951435+00:00"
     },
     {
       "id": "4ba1924022d077",
@@ -2675,7 +2675,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833218+00:00"
+      "checked_at": "2026-12-15T22:45:20.951485+00:00"
     },
     {
       "id": "a977ea7c9a71e7",
@@ -2687,7 +2687,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833267+00:00"
+      "checked_at": "2026-12-15T22:45:20.951567+00:00"
     },
     {
       "id": "c38cb3511162e8",
@@ -2699,7 +2699,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833288+00:00"
+      "checked_at": "2026-12-15T22:45:20.951604+00:00"
     },
     {
       "id": "c5bf6b266b755b",
@@ -2711,7 +2711,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833323+00:00"
+      "checked_at": "2026-12-15T22:45:20.951661+00:00"
     },
     {
       "id": "7ee1dade76d64b",
@@ -2723,7 +2723,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833344+00:00"
+      "checked_at": "2026-12-15T22:45:20.951697+00:00"
     },
     {
       "id": "6d86a222a0f8c6",
@@ -2735,7 +2735,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833378+00:00"
+      "checked_at": "2026-12-15T22:45:20.951754+00:00"
     },
     {
       "id": "074bbccb137960",
@@ -2747,7 +2747,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833399+00:00"
+      "checked_at": "2026-12-15T22:45:20.951789+00:00"
     },
     {
       "id": "cf2c64714b0ce8",
@@ -2759,7 +2759,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833434+00:00"
+      "checked_at": "2026-12-15T22:45:20.951845+00:00"
     },
     {
       "id": "72797a567285e5",
@@ -2771,7 +2771,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:02:37.833454+00:00"
+      "checked_at": "2026-12-15T22:45:20.951881+00:00"
     },
     {
       "id": "8dd3be0511d527",
@@ -2783,7 +2783,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:28.874394+00:00"
+      "checked_at": "2026-12-15T22:47:15.488879+00:00"
     },
     {
       "id": "88b99e1c96f3b9",
@@ -2795,7 +2795,19 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:28.874442+00:00"
+      "checked_at": "2026-12-15T22:47:15.488937+00:00"
+    },
+    {
+      "id": "b71cd8365ee1ca",
+      "authority": "ISRO Careers",
+      "title": "Advt No. NESAC/RMT-TEMP/WI-03/2026 Dated: 15.12.2026: Recruitment to the temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Assocaite-I",
+      "url": "https://www.isro.gov.in/NESACRecruitment25.html",
+      "source_page": "https://www.isro.gov.in/Careers.html",
+      "category": "Central",
+      "status": "Possible notice — verify official notification before applying",
+      "sc_classification": "CHECK_NOTIFICATION",
+      "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
+      "checked_at": "2026-12-15T22:47:29.059876+00:00"
     },
     {
       "id": "f69719ffd85737",
@@ -2807,7 +2819,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:40.493217+00:00"
+      "checked_at": "2026-12-15T22:47:29.060541+00:00"
     },
     {
       "id": "670897e554e064",
@@ -2819,7 +2831,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:40.493305+00:00"
+      "checked_at": "2026-12-15T22:47:29.060651+00:00"
     },
     {
       "id": "f2428023e97cae",
@@ -2831,7 +2843,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:40.493447+00:00"
+      "checked_at": "2026-12-15T22:47:29.060877+00:00"
     },
     {
       "id": "b67b8bcfea8a92",
@@ -2843,7 +2855,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:40.493659+00:00"
+      "checked_at": "2026-12-15T22:47:29.061206+00:00"
     },
     {
       "id": "1f791c8881e129",
@@ -2855,7 +2867,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:40.493750+00:00"
+      "checked_at": "2026-12-15T22:47:29.061336+00:00"
     },
     {
       "id": "be7fe8cc4ccd1f",
@@ -2867,7 +2879,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:40.494209+00:00"
+      "checked_at": "2026-12-15T22:47:29.062034+00:00"
     },
     {
       "id": "9449507f3a81ef",
@@ -2879,7 +2891,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:40.494342+00:00"
+      "checked_at": "2026-12-15T22:47:29.062246+00:00"
     },
     {
       "id": "2536cdf38a9835",
@@ -2891,19 +2903,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:40.494529+00:00"
-    },
-    {
-      "id": "8fa14f256f1b8a",
-      "authority": "ISRO Careers",
-      "title": "Advt No. LPSC/02/2026 dated 15.08.2026 Recruitment to the post of Technical Assistant, Technician 'B', Draughtsman 'B' and Fireman 'A' in LPSC. Read More",
-      "url": "https://www.isro.gov.in/LPSCRecruitment13.html",
-      "source_page": "https://www.isro.gov.in/Careers.html",
-      "category": "Central",
-      "status": "Possible notice — verify official notification before applying",
-      "sc_classification": "CHECK_NOTIFICATION",
-      "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:04:40.494789+00:00"
+      "checked_at": "2026-12-15T22:47:29.062562+00:00"
     },
     {
       "id": "63efb5fcadc689",
@@ -2915,7 +2915,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:53.629407+00:00"
+      "checked_at": "2026-12-15T22:49:46.241242+00:00"
     },
     {
       "id": "1864c15a867fea",
@@ -2927,7 +2927,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:53.629453+00:00"
+      "checked_at": "2026-12-15T22:49:46.241304+00:00"
     },
     {
       "id": "2fc3aef33d830f",
@@ -2939,7 +2939,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180260+00:00"
+      "checked_at": "2026-12-15T22:49:48.029086+00:00"
     },
     {
       "id": "388fbbdffce8ba",
@@ -2951,7 +2951,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180476+00:00"
+      "checked_at": "2026-12-15T22:49:48.029405+00:00"
     },
     {
       "id": "e4122a372e2736",
@@ -2963,7 +2963,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180512+00:00"
+      "checked_at": "2026-12-15T22:49:48.029475+00:00"
     },
     {
       "id": "062dbcd1ac2f3a",
@@ -2975,7 +2975,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180542+00:00"
+      "checked_at": "2026-12-15T22:49:48.029527+00:00"
     },
     {
       "id": "742aae03d16e91",
@@ -2987,7 +2987,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180565+00:00"
+      "checked_at": "2026-12-15T22:49:48.029566+00:00"
     },
     {
       "id": "6d85a30752965d",
@@ -2999,7 +2999,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180612+00:00"
+      "checked_at": "2026-12-15T22:49:48.029641+00:00"
     },
     {
       "id": "ded160bd1d6ae5",
@@ -3011,7 +3011,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180652+00:00"
+      "checked_at": "2026-12-15T22:49:48.029705+00:00"
     },
     {
       "id": "5b9404c3ad8dbe",
@@ -3023,7 +3023,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "SC_ST_OR_BACKLOG",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180712+00:00"
+      "checked_at": "2026-12-15T22:49:48.029800+00:00"
     },
     {
       "id": "9b730049ef3c6c",
@@ -3035,7 +3035,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180755+00:00"
+      "checked_at": "2026-12-15T22:49:48.029867+00:00"
     },
     {
       "id": "7093a11c3c2c50",
@@ -3047,7 +3047,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180777+00:00"
+      "checked_at": "2026-12-15T22:49:48.029904+00:00"
     },
     {
       "id": "d9f011091ff4b0",
@@ -3059,7 +3059,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180803+00:00"
+      "checked_at": "2026-12-15T22:49:48.029944+00:00"
     },
     {
       "id": "3a433f7d8e9d79",
@@ -3071,7 +3071,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180845+00:00"
+      "checked_at": "2026-12-15T22:49:48.030013+00:00"
     },
     {
       "id": "bd0a42801143a3",
@@ -3083,7 +3083,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180865+00:00"
+      "checked_at": "2026-12-15T22:49:48.030048+00:00"
     },
     {
       "id": "9d7e80fa1d0f84",
@@ -3095,7 +3095,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180887+00:00"
+      "checked_at": "2026-12-15T22:49:48.030086+00:00"
     },
     {
       "id": "a1917f39fe98c1",
@@ -3107,7 +3107,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.180916+00:00"
+      "checked_at": "2026-12-15T22:49:48.030132+00:00"
     },
     {
       "id": "cf9462a2902e4e",
@@ -3119,7 +3119,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181007+00:00"
+      "checked_at": "2026-12-15T22:49:48.030269+00:00"
     },
     {
       "id": "f0cbd183a49895",
@@ -3131,7 +3131,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181040+00:00"
+      "checked_at": "2026-12-15T22:49:48.030322+00:00"
     },
     {
       "id": "2fea0a1cc0e16f",
@@ -3143,7 +3143,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181065+00:00"
+      "checked_at": "2026-12-15T22:49:48.030362+00:00"
     },
     {
       "id": "c0dc0cece4f0e0",
@@ -3155,7 +3155,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181105+00:00"
+      "checked_at": "2026-12-15T22:49:48.030426+00:00"
     },
     {
       "id": "f8dd8eb62466bb",
@@ -3167,7 +3167,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181141+00:00"
+      "checked_at": "2026-12-15T22:49:48.030481+00:00"
     },
     {
       "id": "d21a3afaa640a8",
@@ -3179,7 +3179,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181166+00:00"
+      "checked_at": "2026-12-15T22:49:48.030521+00:00"
     },
     {
       "id": "aa655a5f7534aa",
@@ -3191,7 +3191,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181201+00:00"
+      "checked_at": "2026-12-15T22:49:48.030579+00:00"
     },
     {
       "id": "48e169ca6e88d6",
@@ -3203,7 +3203,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181222+00:00"
+      "checked_at": "2026-12-15T22:49:48.030613+00:00"
     },
     {
       "id": "4824e6be347400",
@@ -3215,7 +3215,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181268+00:00"
+      "checked_at": "2026-12-15T22:49:48.030685+00:00"
     },
     {
       "id": "b529579c787803",
@@ -3227,7 +3227,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181304+00:00"
+      "checked_at": "2026-12-15T22:49:48.030737+00:00"
     },
     {
       "id": "50c1c843bbe0ae",
@@ -3239,7 +3239,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181354+00:00"
+      "checked_at": "2026-12-15T22:49:48.030804+00:00"
     },
     {
       "id": "cf39d60b23e586",
@@ -3251,7 +3251,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181379+00:00"
+      "checked_at": "2026-12-15T22:49:48.030846+00:00"
     },
     {
       "id": "a7e62c7cf1ebe7",
@@ -3263,7 +3263,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181400+00:00"
+      "checked_at": "2026-12-15T22:49:48.030885+00:00"
     },
     {
       "id": "3da72470786264",
@@ -3275,7 +3275,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181428+00:00"
+      "checked_at": "2026-12-15T22:49:48.030933+00:00"
     },
     {
       "id": "45e79c659fc44f",
@@ -3287,7 +3287,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181450+00:00"
+      "checked_at": "2026-12-15T22:49:48.030971+00:00"
     },
     {
       "id": "388d0b214b16f4",
@@ -3299,7 +3299,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181472+00:00"
+      "checked_at": "2026-12-15T22:49:48.031008+00:00"
     },
     {
       "id": "e1a3bb1b79bc4b",
@@ -3311,7 +3311,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181528+00:00"
+      "checked_at": "2026-12-15T22:49:48.031099+00:00"
     },
     {
       "id": "cec586aeeffc43",
@@ -3323,7 +3323,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181558+00:00"
+      "checked_at": "2026-12-15T22:49:48.031149+00:00"
     },
     {
       "id": "d83365a6ba2316",
@@ -3335,7 +3335,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "SC_ST_OR_BACKLOG",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181589+00:00"
+      "checked_at": "2026-12-15T22:49:48.031200+00:00"
     },
     {
       "id": "c71f7ee19d8384",
@@ -3347,7 +3347,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181631+00:00"
+      "checked_at": "2026-12-15T22:49:48.031272+00:00"
     },
     {
       "id": "7a3537e101e773",
@@ -3359,7 +3359,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181685+00:00"
+      "checked_at": "2026-12-15T22:49:48.031360+00:00"
     },
     {
       "id": "c896073953a2de",
@@ -3371,7 +3371,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181716+00:00"
+      "checked_at": "2026-12-15T22:49:48.031409+00:00"
     },
     {
       "id": "c45a0a927dc973",
@@ -3383,7 +3383,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181768+00:00"
+      "checked_at": "2026-12-15T22:49:48.031508+00:00"
     },
     {
       "id": "f91bb6a095cc99",
@@ -3395,7 +3395,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181894+00:00"
+      "checked_at": "2026-12-15T22:49:48.031749+00:00"
     },
     {
       "id": "15789fe500ef11",
@@ -3407,7 +3407,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181918+00:00"
+      "checked_at": "2026-12-15T22:49:48.031803+00:00"
     },
     {
       "id": "4f2af74171ad21",
@@ -3419,7 +3419,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181943+00:00"
+      "checked_at": "2026-12-15T22:49:48.031864+00:00"
     },
     {
       "id": "97aeed45ff041e",
@@ -3431,7 +3431,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.181976+00:00"
+      "checked_at": "2026-12-15T22:49:48.031921+00:00"
     },
     {
       "id": "9705cbaa9744f0",
@@ -3443,7 +3443,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182003+00:00"
+      "checked_at": "2026-12-15T22:49:48.031966+00:00"
     },
     {
       "id": "fcdb71c6ae78e6",
@@ -3455,7 +3455,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182040+00:00"
+      "checked_at": "2026-12-15T22:49:48.032020+00:00"
     },
     {
       "id": "5d9f7e74fbc1cf",
@@ -3467,7 +3467,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182120+00:00"
+      "checked_at": "2026-12-15T22:49:48.032151+00:00"
     },
     {
       "id": "a4317672599bdc",
@@ -3479,7 +3479,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182194+00:00"
+      "checked_at": "2026-12-15T22:49:48.032262+00:00"
     },
     {
       "id": "d10bcb442fec73",
@@ -3491,7 +3491,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182237+00:00"
+      "checked_at": "2026-12-15T22:49:48.032346+00:00"
     },
     {
       "id": "6dfb89b2b28ff2",
@@ -3503,7 +3503,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182293+00:00"
+      "checked_at": "2026-12-15T22:49:48.032469+00:00"
     },
     {
       "id": "9a0b599560a2c4",
@@ -3515,7 +3515,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182348+00:00"
+      "checked_at": "2026-12-15T22:49:48.032565+00:00"
     },
     {
       "id": "6f66a46750e95b",
@@ -3527,7 +3527,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182400+00:00"
+      "checked_at": "2026-12-15T22:49:48.032679+00:00"
     },
     {
       "id": "bf557db4e64500",
@@ -3539,7 +3539,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182476+00:00"
+      "checked_at": "2026-12-15T22:49:48.032814+00:00"
     },
     {
       "id": "c696bccbc5d36a",
@@ -3551,7 +3551,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182514+00:00"
+      "checked_at": "2026-12-15T22:49:48.032875+00:00"
     },
     {
       "id": "d4a90a5b4a1e3c",
@@ -3563,7 +3563,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182566+00:00"
+      "checked_at": "2026-12-15T22:49:48.032969+00:00"
     },
     {
       "id": "c8721ec7327f27",
@@ -3575,7 +3575,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182618+00:00"
+      "checked_at": "2026-12-15T22:49:48.033062+00:00"
     },
     {
       "id": "81b475e931c536",
@@ -3587,7 +3587,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182671+00:00"
+      "checked_at": "2026-12-15T22:49:48.033147+00:00"
     },
     {
       "id": "28bac9d497124a",
@@ -3599,7 +3599,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182715+00:00"
+      "checked_at": "2026-12-15T22:49:48.033217+00:00"
     },
     {
       "id": "c9b54de16fbd2b",
@@ -3611,7 +3611,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182760+00:00"
+      "checked_at": "2026-12-15T22:49:48.033289+00:00"
     },
     {
       "id": "bc58f834d592c5",
@@ -3623,7 +3623,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182810+00:00"
+      "checked_at": "2026-12-15T22:49:48.033383+00:00"
     },
     {
       "id": "029edfacdbddf3",
@@ -3635,7 +3635,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182875+00:00"
+      "checked_at": "2026-12-15T22:49:48.033509+00:00"
     },
     {
       "id": "f5215a0101f54e",
@@ -3647,7 +3647,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182917+00:00"
+      "checked_at": "2026-12-15T22:49:48.033572+00:00"
     },
     {
       "id": "e4b6e6a490878a",
@@ -3659,7 +3659,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182947+00:00"
+      "checked_at": "2026-12-15T22:49:48.033621+00:00"
     },
     {
       "id": "53f49c292e0711",
@@ -3671,7 +3671,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.182998+00:00"
+      "checked_at": "2026-12-15T22:49:48.033706+00:00"
     },
     {
       "id": "19839ceddfa44a",
@@ -3683,7 +3683,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183072+00:00"
+      "checked_at": "2026-12-15T22:49:48.033841+00:00"
     },
     {
       "id": "b507173a91f066",
@@ -3695,7 +3695,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183117+00:00"
+      "checked_at": "2026-12-15T22:49:48.033932+00:00"
     },
     {
       "id": "92308188314e06",
@@ -3707,7 +3707,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183201+00:00"
+      "checked_at": "2026-12-15T22:49:48.034068+00:00"
     },
     {
       "id": "7c00c4a846cddd",
@@ -3719,7 +3719,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183258+00:00"
+      "checked_at": "2026-12-15T22:49:48.034156+00:00"
     },
     {
       "id": "96a0622dc2e696",
@@ -3731,7 +3731,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183292+00:00"
+      "checked_at": "2026-12-15T22:49:48.034210+00:00"
     },
     {
       "id": "dbaba490f25ce4",
@@ -3743,7 +3743,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183350+00:00"
+      "checked_at": "2026-12-15T22:49:48.034317+00:00"
     },
     {
       "id": "8cd1c70df7a058",
@@ -3755,7 +3755,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183400+00:00"
+      "checked_at": "2026-12-15T22:49:48.034399+00:00"
     },
     {
       "id": "a010140f30f68d",
@@ -3767,7 +3767,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183452+00:00"
+      "checked_at": "2026-12-15T22:49:48.034497+00:00"
     },
     {
       "id": "d1d856c5080142",
@@ -3779,7 +3779,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183480+00:00"
+      "checked_at": "2026-12-15T22:49:48.034546+00:00"
     },
     {
       "id": "4cd4b23cb028fb",
@@ -3791,7 +3791,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183523+00:00"
+      "checked_at": "2026-12-15T22:49:48.034615+00:00"
     },
     {
       "id": "20b5629a1a1709",
@@ -3803,7 +3803,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183544+00:00"
+      "checked_at": "2026-12-15T22:49:48.034650+00:00"
     },
     {
       "id": "a0fe2e21d7b4b9",
@@ -3815,7 +3815,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183575+00:00"
+      "checked_at": "2026-12-15T22:49:48.034700+00:00"
     },
     {
       "id": "c005a621c4801d",
@@ -3827,7 +3827,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183606+00:00"
+      "checked_at": "2026-12-15T22:49:48.034750+00:00"
     },
     {
       "id": "b3928f3fe8f9d5",
@@ -3839,7 +3839,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183663+00:00"
+      "checked_at": "2026-12-15T22:49:48.034843+00:00"
     },
     {
       "id": "ca4aa77df7216b",
@@ -3851,7 +3851,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183735+00:00"
+      "checked_at": "2026-12-15T22:49:48.034961+00:00"
     },
     {
       "id": "a1fd9207b9d44f",
@@ -3863,7 +3863,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183767+00:00"
+      "checked_at": "2026-12-15T22:49:48.035014+00:00"
     },
     {
       "id": "3e68f29bfde570",
@@ -3875,7 +3875,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183841+00:00"
+      "checked_at": "2026-12-15T22:49:48.035137+00:00"
     },
     {
       "id": "1f456ed4882c6a",
@@ -3887,7 +3887,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183897+00:00"
+      "checked_at": "2026-12-15T22:49:48.035234+00:00"
     },
     {
       "id": "a30188508aa539",
@@ -3899,7 +3899,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183935+00:00"
+      "checked_at": "2026-12-15T22:49:48.035291+00:00"
     },
     {
       "id": "4784e49a425ab1",
@@ -3911,7 +3911,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.183972+00:00"
+      "checked_at": "2026-12-15T22:49:48.035349+00:00"
     },
     {
       "id": "4e164632814d43",
@@ -3923,7 +3923,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184029+00:00"
+      "checked_at": "2026-12-15T22:49:48.035442+00:00"
     },
     {
       "id": "405ebbb942c339",
@@ -3935,7 +3935,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184078+00:00"
+      "checked_at": "2026-12-15T22:49:48.035518+00:00"
     },
     {
       "id": "40d925cc3d0fb9",
@@ -3947,7 +3947,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184175+00:00"
+      "checked_at": "2026-12-15T22:49:48.035637+00:00"
     },
     {
       "id": "2e2f7e9eceb977",
@@ -3959,7 +3959,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184222+00:00"
+      "checked_at": "2026-12-15T22:49:48.035701+00:00"
     },
     {
       "id": "089b9f1badd42d",
@@ -3971,7 +3971,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184271+00:00"
+      "checked_at": "2026-12-15T22:49:48.035773+00:00"
     },
     {
       "id": "a9eca30762a35b",
@@ -3983,7 +3983,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184310+00:00"
+      "checked_at": "2026-12-15T22:49:48.035834+00:00"
     },
     {
       "id": "721997666518fc",
@@ -3995,7 +3995,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184406+00:00"
+      "checked_at": "2026-12-15T22:49:48.035994+00:00"
     },
     {
       "id": "ab807be32d6119",
@@ -4007,7 +4007,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184451+00:00"
+      "checked_at": "2026-12-15T22:49:48.036061+00:00"
     },
     {
       "id": "72ccb58762df4e",
@@ -4019,7 +4019,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184491+00:00"
+      "checked_at": "2026-12-15T22:49:48.036123+00:00"
     },
     {
       "id": "a78c3adbc43993",
@@ -4031,7 +4031,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184517+00:00"
+      "checked_at": "2026-12-15T22:49:48.036165+00:00"
     },
     {
       "id": "faa120362b422d",
@@ -4043,7 +4043,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184558+00:00"
+      "checked_at": "2026-12-15T22:49:48.036229+00:00"
     },
     {
       "id": "7ae107fb09ee8f",
@@ -4055,7 +4055,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184627+00:00"
+      "checked_at": "2026-12-15T22:49:48.036337+00:00"
     },
     {
       "id": "abc9e2e7058a4e",
@@ -4067,7 +4067,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184719+00:00"
+      "checked_at": "2026-12-15T22:49:48.036499+00:00"
     },
     {
       "id": "d00a5fc1530c04",
@@ -4079,19 +4079,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184747+00:00"
-    },
-    {
-      "id": "bdf112b29dc987",
-      "authority": "SEBI Vacancies",
-      "title": "Applications invited for the post of Part-Time Counsellor (on contract basis)",
-      "url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=447",
-      "source_page": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
-      "category": "Statutory Institution",
-      "status": "Possible notice — verify official notification before applying",
-      "sc_classification": "CHECK_NOTIFICATION",
-      "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.184779+00:00"
+      "checked_at": "2026-12-15T22:49:48.036548+00:00"
     },
     {
       "id": "5b22023edf97ed",
@@ -4103,7 +4091,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969065+00:00"
+      "checked_at": "2026-12-15T22:49:49.847522+00:00"
     },
     {
       "id": "1dad6c0243a9ab",
@@ -4115,7 +4103,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969184+00:00"
+      "checked_at": "2026-12-15T22:49:49.847662+00:00"
     },
     {
       "id": "20b47f0b83f2c0",
@@ -4127,7 +4115,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969214+00:00"
+      "checked_at": "2026-12-15T22:49:49.847708+00:00"
     },
     {
       "id": "b0d8cccda5c175",
@@ -4139,7 +4127,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969241+00:00"
+      "checked_at": "2026-12-15T22:49:49.847752+00:00"
     },
     {
       "id": "17ad02b0680088",
@@ -4151,7 +4139,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969269+00:00"
+      "checked_at": "2026-12-15T22:49:49.847795+00:00"
     },
     {
       "id": "c586af1d91c268",
@@ -4163,7 +4151,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969293+00:00"
+      "checked_at": "2026-12-15T22:49:49.847837+00:00"
     },
     {
       "id": "868867268f9e67",
@@ -4175,7 +4163,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969329+00:00"
+      "checked_at": "2026-12-15T22:49:49.847892+00:00"
     },
     {
       "id": "5771e8e2f21d22",
@@ -4187,7 +4175,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969369+00:00"
+      "checked_at": "2026-12-15T22:49:49.847952+00:00"
     },
     {
       "id": "96ef09336cebc7",
@@ -4199,7 +4187,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969404+00:00"
+      "checked_at": "2026-12-15T22:49:49.848008+00:00"
     },
     {
       "id": "ea7ffd55a07567",
@@ -4211,7 +4199,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969438+00:00"
+      "checked_at": "2026-12-15T22:49:49.848062+00:00"
     },
     {
       "id": "f81c56dec25a04",
@@ -4223,7 +4211,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969470+00:00"
+      "checked_at": "2026-12-15T22:49:49.848116+00:00"
     },
     {
       "id": "24a069f98bd387",
@@ -4235,7 +4223,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.969502+00:00"
+      "checked_at": "2026-12-15T22:49:49.848168+00:00"
     },
     {
       "id": "1c386a0b9833fa",
@@ -4247,7 +4235,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.970324+00:00"
+      "checked_at": "2026-12-15T22:49:49.849541+00:00"
     },
     {
       "id": "79e97bea1b361c",
@@ -4259,7 +4247,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.970380+00:00"
+      "checked_at": "2026-12-15T22:49:49.849637+00:00"
     },
     {
       "id": "664328adaa789d",
@@ -4271,7 +4259,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.970412+00:00"
+      "checked_at": "2026-12-15T22:49:49.849693+00:00"
     },
     {
       "id": "18a985a44d8788",
@@ -4283,7 +4271,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.970432+00:00"
+      "checked_at": "2026-12-15T22:49:49.849726+00:00"
     },
     {
       "id": "9dac09fc64667d",
@@ -4295,7 +4283,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.970521+00:00"
+      "checked_at": "2026-12-15T22:49:49.849874+00:00"
     },
     {
       "id": "f4d3333c5da33e",
@@ -4307,7 +4295,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:06:56.970604+00:00"
+      "checked_at": "2026-12-15T22:49:49.850014+00:00"
     },
     {
       "id": "72775dc0637f1e",
@@ -4319,7 +4307,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:01.392131+00:00"
+      "checked_at": "2026-12-15T22:49:54.713194+00:00"
     },
     {
       "id": "2d081a1e3767fa",
@@ -4331,7 +4319,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:01.392362+00:00"
+      "checked_at": "2026-12-15T22:49:54.713585+00:00"
     },
     {
       "id": "2bcf4d0f45129a",
@@ -4343,7 +4331,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.697358+00:00"
+      "checked_at": "2026-12-15T22:49:58.117984+00:00"
     },
     {
       "id": "c3396b96c0e182",
@@ -4355,7 +4343,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.697495+00:00"
+      "checked_at": "2026-12-15T22:49:58.118190+00:00"
     },
     {
       "id": "1cd7109fc3faca",
@@ -4367,7 +4355,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.697518+00:00"
+      "checked_at": "2026-12-15T22:49:58.118227+00:00"
     },
     {
       "id": "d5ee9886413902",
@@ -4379,7 +4367,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.697691+00:00"
+      "checked_at": "2026-12-15T22:49:58.118531+00:00"
     },
     {
       "id": "a0e5941d7a1631",
@@ -4391,7 +4379,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.697718+00:00"
+      "checked_at": "2026-12-15T22:49:58.118577+00:00"
     },
     {
       "id": "4e35072ec56393",
@@ -4403,7 +4391,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.698049+00:00"
+      "checked_at": "2026-12-15T22:49:58.119106+00:00"
     },
     {
       "id": "056d2cbb902b75",
@@ -4415,7 +4403,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.698108+00:00"
+      "checked_at": "2026-12-15T22:49:58.119193+00:00"
     },
     {
       "id": "9d61939771cd24",
@@ -4427,7 +4415,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.698165+00:00"
+      "checked_at": "2026-12-15T22:49:58.119257+00:00"
     },
     {
       "id": "dd71949ff608b2",
@@ -4439,7 +4427,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.698386+00:00"
+      "checked_at": "2026-12-15T22:49:58.119616+00:00"
     },
     {
       "id": "6d273db8b6755a",
@@ -4451,7 +4439,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.698437+00:00"
+      "checked_at": "2026-12-15T22:49:58.119696+00:00"
     },
     {
       "id": "b966d21a9a1ecc",
@@ -4463,7 +4451,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.698518+00:00"
+      "checked_at": "2026-12-15T22:49:58.119811+00:00"
     },
     {
       "id": "14f56159a5b190",
@@ -4475,7 +4463,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.698605+00:00"
+      "checked_at": "2026-12-15T22:49:58.119944+00:00"
     },
     {
       "id": "811ed58fac0ee3",
@@ -4487,7 +4475,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:04.698650+00:00"
+      "checked_at": "2026-12-15T22:49:58.120015+00:00"
     },
     {
       "id": "df73671c576622",
@@ -4499,7 +4487,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.400221+00:00"
+      "checked_at": "2026-12-15T22:50:00.139490+00:00"
     },
     {
       "id": "f85ca9a50b7f5a",
@@ -4511,7 +4499,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.400283+00:00"
+      "checked_at": "2026-12-15T22:50:00.139579+00:00"
     },
     {
       "id": "bddf7765966f69",
@@ -4523,7 +4511,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.400314+00:00"
+      "checked_at": "2026-12-15T22:50:00.139631+00:00"
     },
     {
       "id": "ea95ad9914b005",
@@ -4535,7 +4523,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.400342+00:00"
+      "checked_at": "2026-12-15T22:50:00.139680+00:00"
     },
     {
       "id": "3aef4d4e3a5ff4",
@@ -4547,7 +4535,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.400841+00:00"
+      "checked_at": "2026-12-15T22:50:00.140447+00:00"
     },
     {
       "id": "ea552e020a5650",
@@ -4559,7 +4547,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.401186+00:00"
+      "checked_at": "2026-12-15T22:50:00.140988+00:00"
     },
     {
       "id": "e122538002af81",
@@ -4571,7 +4559,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.402496+00:00"
+      "checked_at": "2026-12-15T22:50:00.143031+00:00"
     },
     {
       "id": "8235ecaafaff64",
@@ -4583,7 +4571,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.402805+00:00"
+      "checked_at": "2026-12-15T22:50:00.143542+00:00"
     },
     {
       "id": "5acabc89f878fa",
@@ -4595,7 +4583,7 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.403129+00:00"
+      "checked_at": "2026-12-15T22:50:00.144048+00:00"
     },
     {
       "id": "bf5f53a57432c8",
@@ -4607,21 +4595,17 @@
       "status": "Possible notice — verify official notification before applying",
       "sc_classification": "CHECK_NOTIFICATION",
       "eligibility": "Not verified. Check qualification, age cutoff, SC reservation/relaxation, domicile, physical standards, fee and last date in the official notice.",
-      "checked_at": "2026-12-13T17:07:06.403392+00:00"
+      "checked_at": "2026-12-15T22:50:00.144495+00:00"
     }
   ],
   "source_errors": [
     {
-      "source": "Kerala Scheduled Caste Development Department",
-      "error": "HTTPSConnectionPool(host='scdd.kerala.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='scdd.kerala.gov.in', port=443) at 0x774ea8448290>, 'Connection to scdd.kerala.gov.in timed out."
-    },
-    {
       "source": "Kerala High Court Main Site",
-      "error": "HTTPSConnectionPool(host='highcourt.kerala.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='highcourt.kerala.gov.in', port=443) at 0x774ea8448aa0>, 'Connection to highcourt.kerala.go"
+      "error": "HTTPSConnectionPool(host='highcourt.kerala.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='highcourt.kerala.gov.in', port=443) at 0x74398cd05610>, 'Connection to highcourt.kerala.go"
     },
     {
       "source": "Kerala High Court Recruitment Portal",
-      "error": "HTTPSConnectionPool(host='hckrecruitment.keralacourts.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='hckrecruitment.keralacourts.in', port=443) at 0x774ea8448170>, 'Connection to hckre"
+      "error": "HTTPSConnectionPool(host='hckrecruitment.keralacourts.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='hckrecruitment.keralacourts.in', port=443) at 0x74398cd04320>, 'Connection to hckre"
     },
     {
       "source": "Kerala Employment",
@@ -4633,15 +4617,15 @@
     },
     {
       "source": "Railway Recruitment Boards",
-      "error": "HTTPSConnectionPool(host='rrb.indianrailways.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrb.indianrailways.gov.in', port=443) at 0x774ea8245670>, 'Connection to rrb.indianrailw"
+      "error": "HTTPSConnectionPool(host='rrb.indianrailways.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='rrb.indianrailways.gov.in', port=443) at 0x74398ca5d3a0>, 'Connection to rrb.indianrailw"
     },
     {
       "source": "IBPS",
-      "error": "HTTPSConnectionPool(host='www.ibps.in', port=443): Max retries exceeded with url: / (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+      "error": "HTTPSConnectionPool(host='www.ibps.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ibps.in', port=443) at 0x74398ca31970>, 'Connection to www.ibps.in timed out. (connect timeout=25)"
     },
     {
       "source": "NABARD Careers",
-      "error": "HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x774ea8247f20>, 'Connection to ww"
+      "error": "HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x74398cb491c0>, 'Connection to ww"
     },
     {
       "source": "Employment News All Jobs",
@@ -4653,7 +4637,7 @@
     },
     {
       "source": "ESIC",
-      "error": "HTTPSConnectionPool(host='www.esic.gov.in', port=443): Max retries exceeded with url: /recruitments (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.esic.gov.in', port=443) at 0x774ea84b5a90>, 'Connection to www.esic.gov.in timed o"
+      "error": "HTTPSConnectionPool(host='www.esic.gov.in', port=443): Max retries exceeded with url: /recruitments (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.esic.gov.in', port=443) at 0x74398c9fa6c0>, 'Connection to www.esic.gov.in timed o"
     },
     {
       "source": "Department of Financial Services",
